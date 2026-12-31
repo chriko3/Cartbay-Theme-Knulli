@@ -4,6 +4,8 @@ A cartridge and disc theme for [Knulli](https://knulli.org) (EmulationStation), 
 
 ![Main menu](docs/menu.png)
 
+**[Watch the demo video on YouTube](https://www.youtube.com/watch?v=Of8B9plSu2s)**
+
 ## Inspired by Socket
 
 The look of this theme is inspired by **Socket**, the Android emulator frontend by Depmots
