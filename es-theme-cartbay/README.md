@@ -69,6 +69,11 @@ Game covers are not included.
 Tested on an Anbernic RG35XX SP with Knulli. Other 640x480 devices running Knulli should work but are untested.
 Other screen formats may look stretched or misplaced.
 
+## Made with Claude
+
+This theme was made by chriko3 with the help of [Claude](https://claude.com/claude-code), an AI assistant by Anthropic.
+Claude helped with the theme code, the 3D models, the image editing and this documentation.
+
 ## Licences
 
 | Part | Licence |
