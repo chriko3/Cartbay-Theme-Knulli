@@ -1,0 +1,4 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables><car>gba</car><lx>0.18</lx><ly>0.3394</ly><lw>0.64</lw><lh>0.3275</lh><asp>1.9542</asp><kind>1</kind><disc>0</disc><artPath>{game:image}</artPath><gx>0.5</gx><gy>0.5031</gy><gw>0.5504</gw><gh>0.2031</gh></variables>
+</theme>

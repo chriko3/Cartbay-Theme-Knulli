@@ -1,0 +1,13 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <image name="titleBg" extra="true"><pos>0.08 0.800</pos><size>0.84 0.094</size><path>./assets/ui/pill.png</path><color>${pill}</color><zIndex>40</zIndex></image>
+    <image name="titleA" extra="true"><pos>0.102 0.8205</pos><size>0.040 0.0533</size><path>./assets/ui/btn-a.png</path><linearSmooth>true</linearSmooth><zIndex>42</zIndex></image>
+    <text name="title" extra="true"><pos>0.158 0.800</pos><size>0.745 0.094</size><text>${system.fullName}</text><fontPath>./assets/fonts/DepartureMono-Regular.otf</fontPath><fontSize>0.043</fontSize><color>${pillInk}</color><alignment>left</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll><zIndex>42</zIndex></text>
+  </view>
+  <view name="gamecarousel">
+    <image name="titleBg" extra="true"><pos>0.08 0.800</pos><size>0.84 0.094</size><path>./assets/ui/pill.png</path><color>${pill}</color><zIndex>40</zIndex></image>
+    <image name="titleA" extra="true"><pos>0.102 0.8205</pos><size>0.040 0.0533</size><path>./assets/ui/btn-a.png</path><linearSmooth>true</linearSmooth><zIndex>42</zIndex></image>
+    <text name="title" extra="true"><pos>0.158 0.800</pos><size>0.745 0.094</size><text>{game:name}</text><fontPath>./assets/fonts/DepartureMono-Regular.otf</fontPath><fontSize>0.043</fontSize><color>${pillInk}</color><alignment>left</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll><zIndex>42</zIndex></text>
+  </view>
+</theme>

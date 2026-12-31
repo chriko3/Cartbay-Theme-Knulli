@@ -1,0 +1,4 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables><car>one</car><lx>0.0946</lx><ly>0.0976</ly><lw>0.8107</lw><lh>0.7992</lh><asp>1.0144</asp><kind>11</kind><disc>1</disc><artPath>{game:image}</artPath><gx>0.5</gx><gy>0.2854</gy><gw>0.4783</gw><gh>0.1918</gh></variables>
+</theme>

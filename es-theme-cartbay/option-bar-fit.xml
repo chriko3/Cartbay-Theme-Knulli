@@ -1,0 +1,17 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <text name="titleBar" extra="true"><pos>0.0789 0.7854</pos><size>0.8438 0.094</size><text>&#xE000;${system.fullName}&#xE001;</text><fontPath>./assets/fonts/SocketBar-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillFit}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><multiLine>false</multiLine><autoScroll>none</autoScroll><zIndex>40</zIndex></text>
+    <text name="titleBtn" extra="true"><pos>0.0789 0.8167</pos><size>0.8438 0.094</size><text>&#xE000;${system.fullName}&#xE001;</text><fontPath>./assets/fonts/SocketIcon-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillInk}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><multiLine>false</multiLine><autoScroll>none</autoScroll><zIndex>42</zIndex></text>
+    <stackpanel name="titleRun" extra="true"><pos>0.5234 0.8</pos><size>0.7453 0.094</size><orientation>horizontal</orientation><clipChildren>false</clipChildren><zIndex>42</zIndex>
+      <text name="title"><pos>0 0</pos><size>1 1</size><scale>1.004</scale><scaleOrigin>125 0</scaleOrigin><text>${system.fullName}</text><fontPath>./assets/fonts/DepartureMono-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillInk}</color><alignment>left</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll></text>
+    </stackpanel>
+  </view>
+  <view name="gamecarousel">
+    <text name="titleBar" extra="true"><pos>0.0789 0.7854</pos><size>0.8438 0.094</size><text>"&#xE000;" + {game:name} + "&#xE001;"</text><fontPath>./assets/fonts/SocketBar-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillFit}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><multiLine>false</multiLine><autoScroll>none</autoScroll><zIndex>40</zIndex></text>
+    <text name="titleBtn" extra="true"><pos>0.0789 0.8167</pos><size>0.8438 0.094</size><text>"&#xE000;" + {game:name} + "&#xE001;"</text><fontPath>./assets/fonts/SocketIcon-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillInk}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><multiLine>false</multiLine><autoScroll>none</autoScroll><zIndex>42</zIndex></text>
+    <stackpanel name="titleRun" extra="true"><pos>0.5234 0.8</pos><size>0.7453 0.094</size><orientation>horizontal</orientation><clipChildren>false</clipChildren><zIndex>42</zIndex>
+      <text name="title"><pos>0 0</pos><size>1 1</size><scale>1.004</scale><scaleOrigin>125 0</scaleOrigin><text>{game:name}</text><fontPath>./assets/fonts/DepartureMono-Regular.otf</fontPath><fontSize>0.0418</fontSize><color>${pillInk}</color><alignment>left</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll></text>
+    </stackpanel>
+  </view>
+</theme>

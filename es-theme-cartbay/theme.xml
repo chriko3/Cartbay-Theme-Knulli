@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Cartbay for Knulli - a cartridge / disc theme for 640x480 handhelds.
+  Inspired by the Socket frontend, not affiliated with it. Licences: see README.md and CREDITS.md
+-->
+<theme defaultView="gamecarousel" defaultTransition="slide">
+  <formatVersion>7</formatVersion>
+
+  <variables><font>./assets/fonts/DepartureMono-Regular.otf</font><menuFont>./assets/fonts/SocketMenu-Regular.otf</menuFont>
+    <car>all</car><lx>0</lx><ly>0</ly><lw>1</lw><lh>1</lh><asp>1</asp><kind>0</kind><disc>0</disc><artPath>{game:image}</artPath><gx>0.5</gx><gy>0.5</gy><gw>0.5</gw><gh>0.3</gh></variables>
+  <include>./assets/label/${system.theme}.xml</include>
+
+  <subset name="cartbay-colors" displayName="Colors">
+    <include name="silver" displayName="Silver">./colors/silver.xml</include>
+    <include name="lavender" displayName="Lavender">./colors/lavender.xml</include>
+    <include name="dark" displayName="Dark">./colors/dark.xml</include>
+    <include name="oled" displayName="OLED black">./colors/oled.xml</include>
+  </subset>
+
+  <subset name="cartbay-title" displayName="Title bar">
+    <include name="fit" displayName="Fits the text">./option-bar-fit.xml</include>
+    <include name="wide" displayName="Full width">./option-bar-wide.xml</include>
+  </subset>
+  <subset name="cartbay-edges" displayName="Rounded screen corners">
+    <include name="on" displayName="On">./option-corners-on.xml</include>
+    <include name="off" displayName="Off">./option-corners-off.xml</include>
+  </subset>
+
+  <view name="system, basic, detailed, grid, gamecarousel">
+    <image name="background" extra="true"><pos>0 0</pos><size>1 1</size><path>./assets/ui/bg-${bg}.png</path><zIndex>-10</zIndex></image>
+    <!-- status: part of the views, so menus cover it -->
+    <image name="statusBg" extra="true"><pos>0.834 0.022</pos><size>0.148 0.075</size><path>./assets/ui/corner-s.png</path><color>${corner}</color><zIndex>90</zIndex></image>
+    <batteryIcon name="bat" extra="true"><pos>0.8527 0.0405</pos><size>0.0534 0.038</size><zIndex>91</zIndex><color>FFFFFF</color><full>./assets/ui/bat-full.png</full><at75>./assets/ui/bat-at75.png</at75><at50>./assets/ui/bat-at50.png</at50><at25>./assets/ui/bat-at25.png</at25><empty>./assets/ui/bat-empty.png</empty><incharge>./assets/ui/bat-charge.png</incharge></batteryIcon>
+    <networkIcon name="net" extra="true"><pos>0.9246 0.0405</pos><size>0.0391 0.038</size><zIndex>92</zIndex><color>FFFFFF</color><networkIcon>./assets/ui/wifi-${bg}.png</networkIcon><planemodeIcon>./assets/ui/wifi-off.png</planemodeIcon></networkIcon>
+    <image name="netOff" extra="true"><pos>0.9246 0.0405</pos><size>0.0391 0.038</size><path>./assets/ui/wifi-off.png</path><zIndex>91</zIndex></image>
+    <image name="clockBg" extra="true"><pos>0.018 0.022</pos><size>0.148 0.075</size><path>./assets/ui/corner-s.png</path><color>${corner}</color><zIndex>90</zIndex><visible>{global:clock}</visible></image>
+    <clock name="clk" extra="true"><pos>0.0336 0.022</pos><size>0.132 0.075</size><color>FFFFFF</color><fontPath>${font}</fontPath><fontSize>0.038</fontSize><alignment>center</alignment><verticalAlignment>center</verticalAlignment><zIndex>91</zIndex></clock>
+    <helpsystem name="help"><pos>0.03 0.945</pos><fontPath>${font}</fontPath><fontSize>0.03</fontSize><textColor>${inkSoft}</textColor><iconColor>${inkSoft}</iconColor></helpsystem>
+  </view>
+
+  <view name="system, basic, detailed, grid, gamecarousel">
+    <sound name="back"><path>./assets/sounds/back.wav</path></sound>
+    <sound name="menuOpen"><path>./assets/sounds/menu.wav</path></sound>
+  </view>
+
+  <!-- status corner -->
+  <view name="screen">
+    <batteryIndicator name="batteryIndicator"><visible>false</visible></batteryIndicator>
+    <text name="clock"><pos>1 1</pos></text>
+  </view>
+
+  <!-- ================= SYSTEMS ================= -->
+  <view name="system">
+    <carousel name="systemcarousel">
+      <type>horizontal</type>
+      <pos>-0.1 0.14</pos><size>1.2 0.66</size>
+      <color>00000000</color>
+      <logoSize>0.293 0.39</logoSize><logoScale>1.65</logoScale><logoAlignment>center</logoAlignment>
+      <maxLogoCount>3</maxLogoCount><minLogoOpacity>1</minLogoOpacity>
+      <defaultTransition>slide</defaultTransition><transitionSpeed>280</transitionSpeed>
+      <scrollSound>./assets/sounds/click.wav</scrollSound>
+      <systemInfoDelay>0</systemInfoDelay>
+      <zIndex>20</zIndex>
+      <itemTemplate>
+        <image name="front">
+          <pos>0.5 0.5</pos><origin>0.5 0.5</origin><size>1 1</size><zIndex>1</zIndex>
+          <default>./assets/bare/0/_default.png</default>
+          <path>"${themePath}/assets/bare/0/" + {system:theme} + ".png"</path>
+          <linearSmooth>true</linearSmooth><opacity>0.6</opacity>
+          <storyboard event="activate">
+            <animation property="opacity" from="0.6" to="0.005" begin="130" duration="70"/>
+          </storyboard>
+          <storyboard event="deactivate"><animation property="opacity" from="0.6" to="0.6" begin="0" duration="1"/></storyboard>
+        </image>
+        <image name="tilted">
+          <pos>0.5 0.5</pos><origin>0.5 0.5</origin><size>1 1</size><zIndex>2</zIndex>
+          <default>./assets/bare/6/_default.png</default>
+          <path>"${themePath}/assets/bare/6/" + {system:theme} + ".png"</path>
+          <linearSmooth>true</linearSmooth><opacity>0.005</opacity>
+          <storyboard event="activate">
+            <animation property="opacity" from="0.005" to="1" begin="0" duration="130"/>
+            <animation property="y" from="0.5" to="0.47" begin="200" duration="350" mode="EaseOut"/>
+            <animation property="y" from="0.47" to="0.53" begin="550" duration="1050" mode="EaseInOut" autoReverse="true" repeat="forever"/>
+          </storyboard>
+          <storyboard event="deactivate"><animation property="opacity" from="0.005" to="0.005" begin="0" duration="1"/></storyboard>
+        </image>
+      </itemTemplate>
+    </carousel>
+    <text name="systemInfo"><visible>false</visible><pos>1 1</pos></text>
+    <image name="tabL" extra="true"><pos>0.185 0.022</pos><size>0.1 0.075</size><path>./assets/ui/tab-l.png</path><zIndex>41</zIndex></image>
+    <image name="tabR" extra="true"><pos>0.715 0.022</pos><size>0.1 0.075</size><path>./assets/ui/tab-r.png</path><zIndex>41</zIndex></image>
+    <image name="stripBg" extra="true"><pos>0.292 0.022</pos><size>0.416 0.075</size><path>./assets/ui/strip.png</path><color>${pillSoft}</color><zIndex>40</zIndex></image>
+    <text name="sysPos" extra="true"><pos>0.302 0.022</pos><size>0.396 0.075</size><text>${system.hardwareType}</text><forceUppercase>true</forceUppercase><fontPath>${font}</fontPath><fontSize>0.036</fontSize><color>${ink}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll><zIndex>42</zIndex></text>
+    <text name="count" extra="true"><pos>0 0.915</pos><size>1 0.05</size><text>{system:total} == 1 ? "1 Game" : tostring({system:total}) + " Games"</text><fontPath>${font}</fontPath><fontSize>0.034</fontSize><color>${inkSoft}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><zIndex>42</zIndex><visible ifHelpPrompts="true">false</visible></text>
+  </view>
+
+  <!-- ================= GAMES ================= -->
+  <include>./carousel-${car}.xml</include>
+  <view name="gamecarousel">
+    <image name="logo"><visible>false</visible></image>
+    <text name="logoText"><visible>false</visible><pos>1 1</pos></text>
+    <text name="headerText"><visible>false</visible></text>
+    <image name="stripBg" extra="true"><pos>0.185 0.022</pos><size>0.63 0.075</size><path>./assets/ui/strip-w.png</path><color>${pillSoft}</color><zIndex>40</zIndex></image>
+    <text name="sys" extra="true"><pos>0.195 0.022</pos><size>0.61 0.075</size><text>${system.fullName}</text><fontPath>${font}</fontPath><fontSize>0.040</fontSize><color>${ink}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll><zIndex>42</zIndex><visible>!exists("${themePath}/assets/long/" + {system:theme} + ".png")</visible></text>
+    <text name="sysLong" extra="true"><pos>0.195 0.022</pos><size>0.61 0.075</size><text>${system.fullName}</text><fontPath>${font}</fontPath><fontSize>0.040</fontSize><color>${ink}</color><alignment>left</alignment><verticalAlignment>center</verticalAlignment><singleLineScroll>true</singleLineScroll><zIndex>42</zIndex><visible>exists("${themePath}/assets/long/" + {system:theme} + ".png")</visible></text>
+    <!-- year and play time; two elements because the frontend cannot nest conditions -->
+    <text name="year" extra="true"><pos>0 0.915</pos><size>1 0.05</size><text>{game:gametime} == 0 ? year({game:releasedate}) : year({game:releasedate}) + " · " + expandseconds({game:gametime})</text><fontPath>./assets/fonts/SocketTime-Regular.otf</fontPath><fontSize>0.034</fontSize><color>${inkSoft}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><zIndex>42</zIndex><visible>!empty(year({game:releasedate}))</visible><visible ifHelpPrompts="true">false</visible></text>
+    <text name="yearless" extra="true"><pos>0 0.915</pos><size>1 0.05</size><text>expandseconds({game:gametime})</text><fontPath>./assets/fonts/SocketTime-Regular.otf</fontPath><fontSize>0.034</fontSize><color>${inkSoft}</color><alignment>center</alignment><verticalAlignment>center</verticalAlignment><zIndex>42</zIndex><visible>empty(year({game:releasedate}))</visible><visible ifHelpPrompts="true">false</visible></text>
+  </view>
+  <view name="gamecarousel, basic, detailed, grid">
+    <!-- click when another console's list slides in (L2/R2) -->
+    <text name="switchClick" extra="true"><pos>0 0</pos><size>0.01 0.01</size><text> </text><opacity>0</opacity><storyboard><sound path="./assets/sounds/click.wav" begin="0" duration="1"/></storyboard></text>
+    <text name="md_description, md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_players, md_lbl_lastplayed, md_lbl_playcount, md_lbl_gametime, md_developer, md_publisher, md_genre, md_players, md_playcount, md_gametime, md_name"><visible>false</visible></text>
+    <datetime name="md_releasedate, md_lastplayed"><visible>false</visible></datetime>
+    <rating name="md_rating"><visible>false</visible></rating>
+    <image name="md_marquee, md_thumbnail"><visible>false</visible></image>
+    <video name="md_video"><visible>false</visible></video>
+  </view>
+  <view name="gamecarousel, basic, grid"><image name="md_image"><visible>false</visible></image></view>
+
+  <!-- fallback views: list and grid -->
+  <view name="basic, detailed, grid">
+    <image name="logo"><visible>false</visible></image>
+    <text name="logoText"><pos>0.195 0.022</pos><size>0.61 0.075</size><text>${system.fullName}</text><fontPath>${font}</fontPath><fontSize>0.040</fontSize><color>${ink}</color><alignment>center</alignment><forceUppercase>false</forceUppercase></text>
+  </view>
+  <view name="basic, detailed">
+    <textlist name="gamelist"><pos>0.03 0.13</pos><size>0.94 0.78</size><fontPath>${font}</fontPath><fontSize>0.042</fontSize><lineSpacing>1.7</lineSpacing><primaryColor>${ink}</primaryColor><secondaryColor>${inkSoft}</secondaryColor><selectorColor>${menuSel}</selectorColor><selectedColor>${menuSelInk}</selectedColor><alignment>left</alignment><horizontalMargin>0.02</horizontalMargin></textlist>
+  </view>
+  <view name="detailed">
+    <textlist name="gamelist"><size>0.54 0.78</size></textlist>
+    <image name="md_image"><pos>0.785 0.5</pos><origin>0.5 0.5</origin><maxSize>0.38 0.66</maxSize></image>
+  </view>
+  <view name="grid">
+    <imagegrid name="gamegrid"><pos>0.03 0.13</pos><size>0.94 0.78</size><autoLayout>4 2</autoLayout><margin>0.015 0.02</margin><imageSource>image</imageSource><scrollDirection>vertical</scrollDirection></imagegrid>
+    <gridtile name="default"><backgroundColor>${pillSoft}</backgroundColor><padding>10 10</padding></gridtile>
+    <gridtile name="selected"><backgroundColor>${pill}</backgroundColor></gridtile>
+  </view>
+
+  <!-- ================= MENU ================= -->
+  <view name="menu">
+    <menuBackground name="menubg"><color>${menuBg}</color><centerColor>${menuBg}</centerColor><scrollbarColor>${menuSel}</scrollbarColor></menuBackground>
+    <menuText name="menutitle"><fontPath>${menuFont}</fontPath><fontSize>0.043</fontSize><color>${ink}</color></menuText>
+    <menuText name="menutext"><fontPath>${menuFont}</fontPath><fontSize>0.036</fontSize><color>${ink}</color><separatorColor>${menuLine}</separatorColor><selectorColor>${menuSel}</selectorColor><selectedColor>${menuSelInk}</selectedColor></menuText>
+    <menuText name="menufooter"><fontPath>${menuFont}</fontPath><fontSize>0.027</fontSize><color>${inkSoft}</color></menuText>
+    <menuTextSmall name="menutextsmall"><fontPath>${menuFont}</fontPath><fontSize>0.03</fontSize><color>${inkSoft}</color></menuTextSmall>
+    <menuGroup name="menugroup"><fontPath>${font}</fontPath><fontSize>0.03</fontSize><color>${inkSoft}</color><separatorColor>${menuLine}</separatorColor><backgroundColor>00000000</backgroundColor></menuGroup>
+  </view>
+</theme>

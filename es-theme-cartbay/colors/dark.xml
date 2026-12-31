@@ -1,0 +1,17 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <bg>dark</bg>
+    <ink>F4F4F7</ink>
+    <inkSoft>B4B7C4</inkSoft>
+    <pill>FFFFFFF5</pill>
+    <pillFit>FFFFFFFF</pillFit>
+    <pillInk>111115</pillInk>
+    <pillSoft>FFFFFF24</pillSoft>
+    <corner>000000FF</corner>
+    <menuBg>1C1D24FA</menuBg>
+    <menuSel>F4F4F7</menuSel>
+    <menuSelInk>111115</menuSelInk>
+    <menuLine>FFFFFF22</menuLine>
+  </variables>
+</theme>

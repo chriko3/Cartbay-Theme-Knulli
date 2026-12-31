@@ -1,0 +1,9 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system, basic, detailed, grid, gamecarousel">
+    <image name="edge0" extra="true"><pos>0 0</pos><origin>0 0</origin><size>0.021875 0.0291667</size><path>./assets/ui/edge0.png</path><zIndex>99</zIndex></image>
+    <image name="edge1" extra="true"><pos>1 0</pos><origin>1 0</origin><size>0.021875 0.0291667</size><path>./assets/ui/edge1.png</path><zIndex>99</zIndex></image>
+    <image name="edge2" extra="true"><pos>0 1</pos><origin>0 1</origin><size>0.021875 0.0291667</size><path>./assets/ui/edge2.png</path><zIndex>99</zIndex></image>
+    <image name="edge3" extra="true"><pos>1 1</pos><origin>1 1</origin><size>0.021875 0.0291667</size><path>./assets/ui/edge3.png</path><zIndex>99</zIndex></image>
+  </view>
+</theme>

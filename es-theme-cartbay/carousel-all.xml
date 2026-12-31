@@ -1,0 +1,507 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="gamecarousel">
+    <gamecarousel name="gamecarousel">
+      <type>horizontal</type>
+      <pos>-0.1 0.12</pos><size>1.2 0.68</size>
+      <color>00000000</color>
+      <logoSize>0.244 0.574</logoSize><logoScale>1.65</logoScale><logoAlignment>center</logoAlignment>
+      <maxLogoCount>3</maxLogoCount><minLogoOpacity>0.55</minLogoOpacity>
+      <defaultTransition>slide</defaultTransition><transitionSpeed>280</transitionSpeed>
+      <imageSource>marquee</imageSource>
+      <scrollSound>./assets/sounds/click.wav</scrollSound>
+      <zIndex>20</zIndex>
+      <itemTemplate>
+        <container name="bob">
+          <pos>0.5 0.5</pos><origin>0.5 0.5</origin><size>1 1</size><zIndex>1</zIndex>
+          <storyboard event="activate">
+            <animation property="y" from="0.5" to="0.47" begin="250" duration="350" mode="EaseOut"/>
+            <animation property="y" from="0.47" to="0.53" begin="600" duration="1050" mode="EaseInOut" autoReverse="true" repeat="forever"/>
+          </storyboard>
+          <storyboard event="deactivate"><animation property="y" from="0.5" to="0.5" begin="0" duration="1"/></storyboard>
+          <container name="win0">
+            <pos>0.2429 0.2798</pos><size>0.5143 0.4443</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "gb") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.1576</uAsp><uKind>14</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo0">
+            <pos>0.5 0.502</pos><origin>0.5 0.5</origin><maxSize>0.4423 0.2755</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "gb")</visible>
+          </image>
+          <container name="win1">
+            <pos>0.2649 0.2963</pos><size>0.4702 0.4112</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "gbc") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.1435</uAsp><uKind>6</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo1">
+            <pos>0.5 0.5019</pos><origin>0.5 0.5</origin><maxSize>0.4044 0.2549</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "gbc")</visible>
+          </image>
+          <container name="win2">
+            <pos>0.18 0.3394</pos><size>0.64 0.3275</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "gba") &amp;&amp; exists({game:image}) &amp;&amp; exists({game:marquee})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.9542</uAsp><uKind>1</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <container name="win2b">
+            <pos>0.18 0.3394</pos><size>0.64 0.3275</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "gba") &amp;&amp; exists({game:image}) &amp;&amp; !exists({game:marquee})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.9542</uAsp><uKind>16</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo2">
+            <pos>0.5 0.5031</pos><origin>0.5 0.5</origin><maxSize>0.5504 0.2031</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "gba")</visible>
+          </image>
+          <container name="win3">
+            <pos>0.1501 0.2327</pos><size>0.6821 0.626</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "nds") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0896</uAsp><uKind>5</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo3">
+            <pos>0.4912 0.5457</pos><origin>0.5 0.5</origin><maxSize>0.5866 0.3881</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "nds")</visible>
+          </image>
+          <container name="win4">
+            <pos>0.3026 0.2857</pos><size>0.3948 0.4358</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "n64") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>0.9059</uAsp><uKind>10</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo4">
+            <pos>0.5 0.5036</pos><origin>0.5 0.5</origin><maxSize>0.3395 0.2702</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "n64")</visible>
+          </image>
+          <container name="win5">
+            <pos>0.1332 0.3795</pos><size>0.7336 0.25</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "snes") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>2.9344</uAsp><uKind>4</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo5">
+            <pos>0.5 0.5045</pos><origin>0.5 0.5</origin><maxSize>0.6309 0.155</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "snes")</visible>
+          </image>
+          <container name="win6">
+            <pos>0.4199 0.0603</pos><size>0.3778 0.6017</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "nes") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>0.6279</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo6">
+            <pos>0.6088 0.3612</pos><origin>0.5 0.5</origin><maxSize>0.3249 0.3731</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "nes")</visible>
+          </image>
+          <container name="win7">
+            <pos>0.1243 0.2536</pos><size>0.7514 0.496</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "virtualboy") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.5149</uAsp><uKind>2</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo7">
+            <pos>0.5 0.5016</pos><origin>0.5 0.5</origin><maxSize>0.6462 0.3075</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "virtualboy")</visible>
+          </image>
+          <container name="win8">
+            <pos>0.2014 0.2991</pos><size>0.5972 0.4093</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "megadrive") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.4591</uAsp><uKind>15</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo8">
+            <pos>0.5 0.5037</pos><origin>0.5 0.5</origin><maxSize>0.5136 0.2538</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "megadrive")</visible>
+          </image>
+          <container name="win9">
+            <pos>0.1856 0.1212</pos><size>0.6234 0.7745</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "atari2600" || {game:system:theme} == "atari7800") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>0.8049</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo9">
+            <pos>0.4973 0.5084</pos><origin>0.5 0.5</origin><maxSize>0.5361 0.4802</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "atari2600" || {game:system:theme} == "atari7800")</visible>
+          </image>
+          <container name="win10">
+            <pos>0.1448 0.169</pos><size>0.7095 0.5515</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "atari5200") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.2865</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo10">
+            <pos>0.4996 0.4447</pos><origin>0.5 0.5</origin><maxSize>0.6102 0.3419</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "atari5200")</visible>
+          </image>
+          <container name="win11">
+            <pos>0.0774 0.079</pos><size>0.8451 0.8328</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "psx") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0148</uAsp><uKind>7</uKind><uDisc>1</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo11">
+            <pos>0.5 0.2747</pos><origin>0.5 0.5</origin><maxSize>0.4986 0.1999</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "psx")</visible>
+          </image>
+          <container name="win12">
+            <pos>0.0774 0.079</pos><size>0.8451 0.8328</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "saturn") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0148</uAsp><uKind>8</uKind><uDisc>1</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo12">
+            <pos>0.5 0.2747</pos><origin>0.5 0.5</origin><maxSize>0.4986 0.1999</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "saturn")</visible>
+          </image>
+          <container name="win13">
+            <pos>0.0774 0.079</pos><size>0.8451 0.8328</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "dreamcast") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0148</uAsp><uKind>3</uKind><uDisc>1</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo13">
+            <pos>0.5 0.2747</pos><origin>0.5 0.5</origin><maxSize>0.4986 0.1999</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "dreamcast")</visible>
+          </image>
+          <container name="win14">
+            <pos>0.0946 0.0976</pos><size>0.8107 0.7992</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "psp") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0144</uAsp><uKind>11</uKind><uDisc>1</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo14">
+            <pos>0.5 0.2854</pos><origin>0.5 0.5</origin><maxSize>0.4783 0.1918</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "psp")</visible>
+          </image>
+          <container name="win15">
+            <pos>0.1854 0.4184</pos><size>0.6292 0.4693</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/15/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.3407</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo15">
+            <pos>0.5 0.6531</pos><origin>0.5 0.5</origin><maxSize>0.5411 0.291</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/15/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win16">
+            <pos>0.133 0.1265</pos><size>0.7339 0.2936</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "c64") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>2.4997</uAsp><uKind>12</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo16">
+            <pos>0.5 0.2733</pos><origin>0.5 0.5</origin><maxSize>0.6312 0.182</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "c64")</visible>
+          </image>
+          <container name="win17">
+            <pos>0.0973 0.3301</pos><size>0.6851 0.4291</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "mame") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.5966</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo17">
+            <pos>0.4399 0.5446</pos><origin>0.5 0.5</origin><maxSize>0.5892 0.266</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "mame")</visible>
+          </image>
+          <container name="win18">
+            <pos>0.1097 0.3589</pos><size>0.7806 0.4371</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "ports") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.7859</uAsp><uKind>13</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo18">
+            <pos>0.5 0.5775</pos><origin>0.5 0.5</origin><maxSize>0.6713 0.271</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "ports")</visible>
+          </image>
+          <container name="win19">
+            <pos>0.2658 0.2717</pos><size>0.4684 0.4569</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "pico8") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0252</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo19">
+            <pos>0.5 0.5001</pos><origin>0.5 0.5</origin><maxSize>0.4028 0.2833</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "pico8")</visible>
+          </image>
+          <container name="win20">
+            <pos>0.1242 0.2236</pos><size>0.7516 0.5576</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/20/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.3479</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo20">
+            <pos>0.5 0.5024</pos><origin>0.5 0.5</origin><maxSize>0.6464 0.3457</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/20/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win21">
+            <pos>0.1806 0.3581</pos><size>0.6388 0.287</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/21/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>2.2258</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo21">
+            <pos>0.5 0.5016</pos><origin>0.5 0.5</origin><maxSize>0.5494 0.1779</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/21/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win22">
+            <pos>0.1271 0.3098</pos><size>0.7457 0.3903</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "neogeo" || {game:system:theme} == "atomiswave") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.9106</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo22">
+            <pos>0.5 0.505</pos><origin>0.5 0.5</origin><maxSize>0.6413 0.242</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "neogeo" || {game:system:theme} == "atomiswave")</visible>
+          </image>
+          <container name="win23">
+            <pos>0.0753 0.0769</pos><size>0.8493 0.8369</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/23/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0148</uAsp><uKind>0</uKind><uDisc>1</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo23">
+            <pos>0.5 0.2736</pos><origin>0.5 0.5</origin><maxSize>0.5011 0.2009</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/23/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win24">
+            <pos>0.1405 0.2293</pos><size>0.719 0.5446</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/24/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.3202</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo24">
+            <pos>0.5 0.5016</pos><origin>0.5 0.5</origin><maxSize>0.6183 0.3377</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/24/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win25">
+            <pos>0.1107 0.3451</pos><size>0.7786 0.4333</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/25/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.7969</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo25">
+            <pos>0.5 0.5617</pos><origin>0.5 0.5</origin><maxSize>0.6696 0.2686</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/25/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win26">
+            <pos>0.1929 0.0942</pos><size>0.6142 0.6427</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "odyssey2" || {game:system:theme} == "videopacplus" || {game:system:theme} == "channelf" || {game:system:theme} == "colecovision") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>0.9557</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo26">
+            <pos>0.5 0.4156</pos><origin>0.5 0.5</origin><maxSize>0.5282 0.3985</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "odyssey2" || {game:system:theme} == "videopacplus" || {game:system:theme} == "channelf" || {game:system:theme} == "colecovision")</visible>
+          </image>
+          <container name="win27">
+            <pos>0.133 0.1265</pos><size>0.7339 0.2936</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/27/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>2.4997</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo27">
+            <pos>0.5 0.2733</pos><origin>0.5 0.5</origin><maxSize>0.6312 0.182</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/27/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win28">
+            <pos>0.2732 0.2399</pos><size>0.4536 0.5181</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "pcengine" || {game:system:theme} == "supergrafx" || {game:system:theme} == "gamate") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>0.8755</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo28">
+            <pos>0.5 0.499</pos><origin>0.5 0.5</origin><maxSize>0.3901 0.3212</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "pcengine" || {game:system:theme} == "supergrafx" || {game:system:theme} == "gamate")</visible>
+          </image>
+          <container name="win29">
+            <pos>0.1134 0.3167</pos><size>0.7733 0.3696</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/29/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>2.0923</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo29">
+            <pos>0.5 0.5015</pos><origin>0.5 0.5</origin><maxSize>0.665 0.2292</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/29/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win30">
+            <pos>0.1943 0.2901</pos><size>0.6113 0.4264</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "pico" || {game:system:theme} == "sega32x") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.4336</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo30">
+            <pos>0.5 0.5033</pos><origin>0.5 0.5</origin><maxSize>0.5257 0.2644</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "pico" || {game:system:theme} == "sega32x")</visible>
+          </image>
+          <container name="win31">
+            <pos>0.2481 0.2541</pos><size>0.5038 0.4916</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>exists("${themePath}/assets/shape/31/" + {game:system:theme} + ".png") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0248</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo31">
+            <pos>0.5 0.4999</pos><origin>0.5 0.5</origin><maxSize>0.4333 0.3048</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; exists("${themePath}/assets/shape/31/" + {game:system:theme} + ".png")</visible>
+          </image>
+          <container name="win32">
+            <pos>0.2203 0.3383</pos><size>0.5595 0.3293</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "satellaview" || {game:system:theme} == "sgb-msu1" || {game:system:theme} == "sgb" || {game:system:theme} == "solarus") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.6991</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo32">
+            <pos>0.5 0.503</pos><origin>0.5 0.5</origin><maxSize>0.4812 0.2042</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "satellaview" || {game:system:theme} == "sgb-msu1" || {game:system:theme} == "sgb" || {game:system:theme} == "solarus")</visible>
+          </image>
+          <container name="win33">
+            <pos>0.2359 0.2551</pos><size>0.5282 0.4927</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "supervision" || {game:system:theme} == "gb2players" || {game:system:theme} == "gbc2players" || {game:system:theme} == "megaduck") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0721</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo33">
+            <pos>0.5 0.5014</pos><origin>0.5 0.5</origin><maxSize>0.4543 0.3055</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "supervision" || {game:system:theme} == "gb2players" || {game:system:theme} == "gbc2players" || {game:system:theme} == "megaduck")</visible>
+          </image>
+          <container name="win34">
+            <pos>0.1565 0.239</pos><size>0.6869 0.6172</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "3ds") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.1129</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo34">
+            <pos>0.5 0.5476</pos><origin>0.5 0.5</origin><maxSize>0.5907 0.3827</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "3ds")</visible>
+          </image>
+          <container name="win35">
+            <pos>0.1493 0.2742</pos><size>0.7014 0.4578</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "atarijaguar") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.5321</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo35">
+            <pos>0.5 0.5031</pos><origin>0.5 0.5</origin><maxSize>0.6032 0.2838</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "atarijaguar")</visible>
+          </image>
+          <container name="win36">
+            <pos>0.1076 0.1792</pos><size>0.7848 0.6386</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "atarilynx") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.2289</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo36">
+            <pos>0.5 0.4985</pos><origin>0.5 0.5</origin><maxSize>0.6749 0.3959</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "atarilynx")</visible>
+          </image>
+          <container name="win37">
+            <pos>0.3931 0.4309</pos><size>0.2435 0.1815</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "auto-allgames") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.3416</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo37">
+            <pos>0.5149 0.5216</pos><origin>0.5 0.5</origin><maxSize>0.2094 0.1125</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "auto-allgames")</visible>
+          </image>
+          <container name="win38">
+            <pos>0.3163 0.3241</pos><size>0.3691 0.3545</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "auto-at2players") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.0412</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo38">
+            <pos>0.5009 0.5013</pos><origin>0.5 0.5</origin><maxSize>0.3174 0.2198</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "auto-at2players")</visible>
+          </image>
+          <container name="win39">
+            <pos>0.2429 0.2798</pos><size>0.5143 0.4443</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "auto-favorites") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.1576</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo39">
+            <pos>0.5 0.502</pos><origin>0.5 0.5</origin><maxSize>0.4423 0.2755</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "auto-favorites")</visible>
+          </image>
+          <container name="win40">
+            <pos>0.2128 0.307</pos><size>0.5744 0.3887</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "gameandwatch" || {game:system:theme} == "lcdgames") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.4777</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo40">
+            <pos>0.5 0.5013</pos><origin>0.5 0.5</origin><maxSize>0.494 0.241</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "gameandwatch" || {game:system:theme} == "lcdgames")</visible>
+          </image>
+          <container name="win41">
+            <pos>0.1767 0.2826</pos><size>0.6465 0.4405</size><zIndex>1</zIndex><clipChildren>true</clipChildren><visible>({game:system:theme} == "mastersystem") &amp;&amp; exists({game:image})</visible>
+            <image name="art">
+              <pos>-1.5 -1.5</pos><size>4 4</size><linearSmooth>true</linearSmooth><path>{game:image}</path>
+              <shader><path>${themePath}/assets/shader/label.glsl</path><uAsp>1.4677</uAsp><uKind>0</uKind><uDisc>0</uDisc></shader>
+            </image>
+          </container>
+          <image name="logo41">
+            <pos>0.5 0.5029</pos><origin>0.5 0.5</origin><maxSize>0.556 0.2731</maxSize><zIndex>5</zIndex><linearSmooth>true</linearSmooth>
+            <path>{game:marquee}</path><visible>exists({game:marquee}) &amp;&amp; (({game:system:theme} == "gba" || {game:system:theme} == "c64") || !exists({game:image})) &amp;&amp; ({game:system:theme} == "mastersystem")</visible>
+          </image>
+          <image name="body">
+            <pos>0 0</pos><size>1 1</size><linearSmooth>true</linearSmooth><zIndex>2</zIndex>
+            <path>"${themePath}/assets/frame/" + {game:system:theme} + ".png"</path>
+            <visible>exists({game:image})</visible>
+          </image>
+          <image name="blank">
+            <pos>0 0</pos><size>1 1</size><linearSmooth>true</linearSmooth><zIndex>2</zIndex>
+            <default>./assets/blank/_default.png</default>
+            <path>"${themePath}/assets/blank/" + {game:system:theme} + ".png"</path>
+            <visible>!exists({game:image})</visible>
+          </image>
+          <image name="fav"><pos>0.80 0.12</pos><size>0.12 0.12</size><path>./assets/ui/fav.png</path><linearSmooth>true</linearSmooth><visible>{game:favorite}</visible><zIndex>9</zIndex></image>
+        </container>
+      </itemTemplate>
+    </gamecarousel>
+  </view>
+</theme>
