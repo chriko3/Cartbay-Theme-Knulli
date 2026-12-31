@@ -22,6 +22,38 @@ It contains no code, models, sounds or other files from Socket.
 - Long titles scroll
 - Options: four colour schemes, title bar style, rounded screen corners
 
+## Models
+
+The systems use two kinds of models.
+
+**Based on real photos:** the front is a real photo of the cartridge or disc, straightened, retouched and placed on a 3D body.
+
+| System | Model |
+| --- | --- |
+| Game Boy, Game Boy Color, Game Boy Advance | Cartridge |
+| Nintendo DS | Game card |
+| NES, SNES, Nintendo 64 | Cartridge |
+| PSP | UMD |
+| Atari 2600, Atari 5200 | Cartridge |
+| Atari 7800 | Cartridge, made from the Atari 2600 photo |
+| PICO-8 | SD card |
+| Favourites | Game Boy cartridge, recoloured in gold |
+| Arcade (MAME) | Circuit board, partly drawn, with chips and contacts from a photo of a Nintendo 64 board |
+| All games | Pile of the cartridges above, with a modelled disc |
+
+**Regular 3D models:** built by hand, without photos.
+
+| System | Model |
+| --- | --- |
+| Mega Drive, Virtual Boy | Cartridge |
+| PlayStation, Saturn, Dreamcast | Disc |
+| Amiga | 3.5" floppy disk |
+| Commodore 64 | 5.25" floppy disk |
+| Ports | USB stick |
+| All other systems | Simpler 3D models |
+
+The photographers are listed in [CREDITS.md](CREDITS.md).
+
 ## Installation
 
 1. Download this repository and unpack it.
